@@ -1,0 +1,182 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/pages/FrontPage.gd" id="1"]
+[ext_resource type="Texture2D" path="res://icons/refresh.svg" id="2"]
+
+[node name="FrontPage" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Layout" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Bar" type="PanelContainer" parent="Layout"]
+theme_type_variation = &"Bar"
+
+[node name="BarPad" type="MarginContainer" parent="Layout/Bar"]
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 2
+
+[node name="BarRow" type="HBoxContainer" parent="Layout/Bar/BarPad"]
+
+[node name="Logo" type="Label" parent="Layout/Bar/BarPad/BarRow"]
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_type_variation = &"Logo"
+text = "MCANK NEWS"
+
+[node name="Edition" type="Label" parent="Layout/Bar/BarPad/BarRow"]
+unique_name_in_owner = true
+size_flags_vertical = 4
+theme_type_variation = &"Meta"
+
+[node name="Refresh" type="Button" parent="Layout/Bar/BarPad/BarRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(48, 48)
+theme_type_variation = &"IconButton"
+icon = ExtResource("2")
+icon_alignment = 1
+tooltip_text = "Sayıyı yenile"
+
+[node name="Scroll" type="ScrollContainer" parent="Layout"]
+unique_name_in_owner = true
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+scroll_deadzone = 8
+
+[node name="Margin" type="MarginContainer" parent="Layout/Scroll"]
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 28
+
+[node name="Content" type="VBoxContainer" parent="Layout/Scroll/Margin"]
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="ArchiveNotice" type="PanelContainer" parent="Layout/Scroll/Margin/Content"]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 1
+theme_type_variation = &"Notice"
+
+[node name="ArchiveRow" type="HBoxContainer" parent="Layout/Scroll/Margin/Content/ArchiveNotice"]
+mouse_filter = 2
+
+[node name="ArchiveText" type="Label" parent="Layout/Scroll/Margin/Content/ArchiveNotice/ArchiveRow"]
+size_flags_horizontal = 3
+theme_type_variation = &"Setting"
+text = "Arşivden bir sayı okuyorsun"
+
+[node name="BackToLatest" type="Button" parent="Layout/Scroll/Margin/Content/ArchiveNotice/ArchiveRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+mouse_filter = 1
+theme_type_variation = &"TextButton"
+text = "Güncel sayı"
+
+[node name="SampleNotice" type="PanelContainer" parent="Layout/Scroll/Margin/Content"]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 1
+theme_type_variation = &"Notice"
+
+[node name="SampleText" type="Label" parent="Layout/Scroll/Margin/Content/SampleNotice"]
+autowrap_mode = 3
+theme_type_variation = &"Hint"
+text = "Örnek sayı. Haberler uydurmadır; ilk gerçek sayı gelince yerini alır."
+
+[node name="GreetingTexts" type="VBoxContainer" parent="Layout/Scroll/Margin/Content"]
+mouse_filter = 2
+theme_override_constants/separation = 3
+
+[node name="Greeting" type="Label" parent="Layout/Scroll/Margin/Content/GreetingTexts"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"Greeting"
+
+[node name="GreetingLine" type="Label" parent="Layout/Scroll/Margin/Content/GreetingTexts"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"BodyMuted"
+
+[node name="Headlines" type="VBoxContainer" parent="Layout/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="EditorBox" type="PanelContainer" parent="Layout/Scroll/Margin/Content"]
+mouse_filter = 1
+theme_type_variation = &"Card"
+
+[node name="EditorTexts" type="VBoxContainer" parent="Layout/Scroll/Margin/Content/EditorBox"]
+mouse_filter = 2
+theme_override_constants/separation = 7
+
+[node name="EditorHead" type="HBoxContainer" parent="Layout/Scroll/Margin/Content/EditorBox/EditorTexts"]
+mouse_filter = 2
+
+[node name="EditorTitle" type="Label" parent="Layout/Scroll/Margin/Content/EditorBox/EditorTexts/EditorHead"]
+size_flags_horizontal = 3
+theme_type_variation = &"Kicker"
+text = "Bu sayıda"
+
+[node name="IssueSize" type="Label" parent="Layout/Scroll/Margin/Content/EditorBox/EditorTexts/EditorHead"]
+unique_name_in_owner = true
+theme_type_variation = &"Meta"
+
+[node name="EditorNote" type="Label" parent="Layout/Scroll/Margin/Content/EditorBox/EditorTexts"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"Point"
+
+[node name="Focus" type="VBoxContainer" parent="Layout/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="FocusTitle" type="Label" parent="Layout/Scroll/Margin/Content/Focus"]
+theme_type_variation = &"BlockTitle"
+text = "Sana özel"
+
+[node name="FocusScroll" type="ScrollContainer" parent="Layout/Scroll/Margin/Content/Focus"]
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 0
+scroll_deadzone = 8
+mouse_filter = 1
+
+[node name="FocusRow" type="HBoxContainer" parent="Layout/Scroll/Margin/Content/Focus/FocusScroll"]
+unique_name_in_owner = true
+mouse_filter = 1
+theme_override_constants/separation = 10
+
+[node name="Teams" type="VBoxContainer" parent="Layout/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Sections" type="VBoxContainer" parent="Layout/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 18
+
+[node name="EndText" type="Label" parent="Layout/Scroll/Margin/Content"]
+unique_name_in_owner = true
+horizontal_alignment = 1
+autowrap_mode = 3
+theme_type_variation = &"Hint"

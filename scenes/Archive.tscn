@@ -1,0 +1,56 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/pages/Archive.gd" id="1"]
+
+[node name="Archive" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+scroll_deadzone = 8
+
+[node name="Margin" type="MarginContainer" parent="Scroll"]
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 28
+
+[node name="Content" type="VBoxContainer" parent="Scroll/Margin"]
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="Scroll/Margin/Content"]
+theme_type_variation = &"PageTitle"
+text = "Arşiv"
+
+[node name="Hint" type="Label" parent="Scroll/Margin/Content"]
+autowrap_mode = 3
+theme_type_variation = &"Hint"
+text = "Son 7 sayı cihazda saklanır, internetsiz de açılır."
+
+[node name="Rows" type="VBoxContainer" parent="Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Empty" type="Label" parent="Scroll/Margin/Content"]
+unique_name_in_owner = true
+visible = false
+autowrap_mode = 3
+theme_type_variation = &"BodyMuted"
+text = "Henüz kayıtlı sayı yok. İlk sayı indirilince burada görünür."

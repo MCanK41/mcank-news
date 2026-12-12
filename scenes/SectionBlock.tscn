@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/SectionBlock.gd" id="1"]
+
+[node name="SectionBlock" type="VBoxContainer"]
+script = ExtResource("1")
+theme_override_constants/separation = 10
+
+[node name="Head" type="HBoxContainer" parent="."]
+
+[node name="Title" type="Label" parent="Head"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+size_flags_vertical = 4
+theme_type_variation = &"BlockTitle"
+
+[node name="More" type="Button" parent="Head"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(44, 44)
+mouse_filter = 1
+theme_type_variation = &"TextButton"
+
+[node name="Stories" type="VBoxContainer" parent="."]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 10

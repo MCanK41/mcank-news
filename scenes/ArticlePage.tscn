@@ -1,0 +1,192 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/pages/ArticlePage.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/SwipeDetector.gd" id="2"]
+[ext_resource type="Texture2D" path="res://icons/back.svg" id="3"]
+[ext_resource type="Texture2D" path="res://icons/link.svg" id="4"]
+[ext_resource type="Script" path="res://scripts/ui/RemoteImage.gd" id="5"]
+
+[node name="ArticlePage" type="PanelContainer"]
+script = ExtResource("1")
+theme_type_variation = &"ArticleBack"
+
+[node name="Swipe" type="Node" parent="." node_paths=PackedStringArray("area")]
+script = ExtResource("2")
+unique_name_in_owner = true
+area = NodePath("../Layout/Body")
+
+[node name="Layout" type="VBoxContainer" parent="."]
+
+[node name="Bar" type="PanelContainer" parent="Layout"]
+theme_type_variation = &"Bar"
+
+[node name="BarPad" type="MarginContainer" parent="Layout/Bar"]
+theme_override_constants/margin_left = 4
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_bottom = 0
+
+[node name="BarRow" type="HBoxContainer" parent="Layout/Bar/BarPad"]
+
+[node name="Back" type="Button" parent="Layout/Bar/BarPad/BarRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(48, 48)
+theme_type_variation = &"IconButton"
+icon = ExtResource("3")
+icon_alignment = 1
+tooltip_text = "Geri"
+
+[node name="Position" type="Label" parent="Layout/Bar/BarPad/BarRow"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+horizontal_alignment = 1
+size_flags_vertical = 4
+theme_type_variation = &"Meta"
+
+[node name="Open" type="Button" parent="Layout/Bar/BarPad/BarRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(48, 48)
+theme_type_variation = &"IconButton"
+icon = ExtResource("4")
+icon_alignment = 1
+tooltip_text = "Kaynağı aç"
+
+[node name="Body" type="Control" parent="Layout"]
+size_flags_vertical = 3
+clip_contents = true
+
+[node name="Scroll" type="ScrollContainer" parent="Layout/Body"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+scroll_deadzone = 8
+
+[node name="Margin" type="MarginContainer" parent="Layout/Body/Scroll"]
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 32
+
+[node name="Content" type="VBoxContainer" parent="Layout/Body/Scroll/Margin"]
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="Image" type="TextureRect" parent="Layout/Body/Scroll/Margin/Content"]
+script = ExtResource("5")
+mouse_filter = 2
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 230)
+corner_radius = 16.0
+
+[node name="Kicker" type="Label" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+theme_type_variation = &"Kicker"
+
+[node name="Title" type="Label" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"ArticleHead"
+
+[node name="Meta" type="Label" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"Meta"
+
+[node name="Short" type="Label" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"Lede"
+
+[node name="PointsBox" type="PanelContainer" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 1
+theme_type_variation = &"Card"
+
+[node name="PointsTexts" type="VBoxContainer" parent="Layout/Body/Scroll/Margin/Content/PointsBox"]
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="PointsTitle" type="Label" parent="Layout/Body/Scroll/Margin/Content/PointsBox/PointsTexts"]
+theme_type_variation = &"Kicker"
+text = "Öne çıkan bilgiler"
+
+[node name="Points" type="VBoxContainer" parent="Layout/Body/Scroll/Margin/Content/PointsBox/PointsTexts"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 9
+
+[node name="Paragraphs" type="VBoxContainer" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="Excerpt" type="Label" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+visible = false
+autowrap_mode = 3
+theme_type_variation = &"Hint"
+text = "Bu haberin özeti henüz üretilmedi; kaynağın kendi girişini okudun. Devamı kaynakta."
+
+[node name="Community" type="PanelContainer" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 1
+theme_type_variation = &"Card"
+
+[node name="CommunityBox" type="VBoxContainer" parent="Layout/Body/Scroll/Margin/Content/Community"]
+mouse_filter = 2
+theme_override_constants/separation = 7
+
+[node name="CommunityHead" type="HBoxContainer" parent="Layout/Body/Scroll/Margin/Content/Community/CommunityBox"]
+mouse_filter = 2
+
+[node name="CommunityTitle" type="Label" parent="Layout/Body/Scroll/Margin/Content/Community/CommunityBox/CommunityHead"]
+size_flags_horizontal = 3
+theme_type_variation = &"BigTitle"
+text = "Ne diyorlar?"
+
+[node name="Sentiment" type="Label" parent="Layout/Body/Scroll/Margin/Content/Community/CommunityBox/CommunityHead"]
+unique_name_in_owner = true
+size_flags_vertical = 4
+theme_type_variation = &"Karisik"
+
+[node name="CommunityText" type="Label" parent="Layout/Body/Scroll/Margin/Content/Community/CommunityBox"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"Point"
+
+[node name="CommunityFrom" type="Label" parent="Layout/Body/Scroll/Margin/Content/Community/CommunityBox"]
+unique_name_in_owner = true
+theme_type_variation = &"Meta"
+
+[node name="Source" type="Button" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 50)
+mouse_filter = 1
+theme_type_variation = &"Primary"
+
+[node name="Others" type="HFlowContainer" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+
+[node name="NextBox" type="VBoxContainer" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="NextTitle" type="Label" parent="Layout/Body/Scroll/Margin/Content/NextBox"]
+theme_type_variation = &"BlockTitle"
+text = "Sıradaki haber"
+
+[node name="NextSlot" type="VBoxContainer" parent="Layout/Body/Scroll/Margin/Content/NextBox"]
+unique_name_in_owner = true
+mouse_filter = 2

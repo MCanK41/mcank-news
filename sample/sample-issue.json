@@ -1,0 +1,485 @@
+{
+ "id": "2026-12-13-sabah",
+ "edition": "sabah",
+ "number": 347,
+ "publishedAt": "2026-12-13T08:00:00+03:00",
+ "greeting": "Günaydın, Can. Kahven hazırsa başlayalım, gece epey hareketli geçti.",
+ "editorNote": "Gece iki büyük sahne vardı: kemer beşinci rauntta el değiştirdi, ödül töreninde ise küçük bir ekip yılın oyununu aldı. Parkede 51 sayılık bir performans var. Motor tarafındaki bakım sürümü mobil dokunma hatalarını gideriyor, projeni yükseltmeden önce haberine göz at.",
+ "headlines": [
+  "a001",
+  "a017",
+  "a009"
+ ],
+ "sections": [
+  {
+   "id": "spor",
+   "title": "Spor",
+   "summary": "Gece dövüş vardı: ana karşılaşma beşinci rauntta bitti. Parkede uzatmaya giden iki maç, futbolda ise ara transfer hareketliliği öne çıktı.",
+   "subsections": [
+    {
+     "id": "ufc",
+     "title": "UFC",
+     "articles": [
+      {
+       "id": "a001",
+       "title": "Kaan Demirel beşinci rauntta bitirdi, kemer el değiştirdi",
+       "short": "Demirel, ilk üç raundu geride kapattığı ana karşılaşmayı son raundun ikinci dakikasında boğma tekniğiyle kazandı.",
+       "long": "Ana karşılaşmada ilk üç raunt eski şampiyon Rafael Monteiro'nun üstünlüğünde geçti. Demirel dördüncü rauntta tempoyu yükseltti ve rakibini kafese sıkıştırdı. Son raundun ikinci dakikasında yere aldığı Monteiro'yu arkadan boğma ile pes ettirdi. Demirel maç sonunda kemeri ilk kez ülkesinde savunmak istediğini söyledi. Monteiro'nun kampı rövanş talebini aynı gece iletti.",
+       "community": {
+        "summary": "Çoğunluk gecenin en iyi bitirişi olduğunda birleşiyor. Tartışma, ilk üç raundun hakem puanlarında: bazı kullanıcılar maç karara gitse sonucun çok farklı olacağını yazıyor.",
+        "sentiment": "olumlu",
+        "from": "r/MMA"
+       },
+       "source": {
+        "name": "Örnek Dövüş",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-13T02:10:00+03:00",
+       "importance": 9,
+       "readMinutes": 3
+      },
+      {
+       "id": "a002",
+       "title": "Orta siklet eleme maçı iptal edildi",
+       "short": "Tartıda limiti 1,8 kilo aşan Owen Hartley'in maçı, rakibi anlaşmayı kabul etmeyince karttan çıkarıldı.",
+       "long": "Hartley sabah tartısında limitin 1,8 kilo üzerinde kaldı. Ek süre verilmesine rağmen kiloyu veremedi. Rakibi Luis Ortega, farklı kiloda dövüşme teklifini reddetti. Organizasyon maçın şubat ayına alınabileceğini belirtti. Ortega'ya katılım ücretinin ödeneceği açıklandı.",
+       "community": {
+        "summary": "Yorumların çoğu Ortega'yı haklı buluyor. Azınlık bir grup ise kilo kesme kurallarının değişmesi gerektiğini savunuyor.",
+        "sentiment": "karışık",
+        "from": "r/ufc"
+       },
+       "source": {
+        "name": "Örnek Spor",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T21:40:00+03:00",
+       "importance": 6,
+       "readMinutes": 2
+      },
+      {
+       "id": "a003",
+       "title": "Şubat kartının ilk iki maçı açıklandı",
+       "short": "Hafif siklette iki genç yetenek ana kartın açılışında karşılaşacak.",
+       "long": "Organizasyon şubat etkinliğinin ilk iki maçını duyurdu. Ana kartın açılışında yenilgisiz iki hafif siklet dövüşçü var. Diğer eşleşme kadınlar sinek sıklette. Ana karşılaşmanın ocak ayında açıklanması bekleniyor.",
+       "source": {
+        "name": "Örnek Dövüş",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T18:25:00+03:00",
+       "importance": 4,
+       "readMinutes": 1
+      }
+     ]
+    },
+    {
+     "id": "nba",
+     "title": "NBA",
+     "articles": [
+      {
+       "id": "a004",
+       "title": "Çift uzatmalı gecede 51 sayı",
+       "short": "Deniz Aksoy kariyer rekorunu kırdı, takımı deplasmanda 138-134 kazandı.",
+       "long": "Maç normal sürede 112-112 berabere bitti. Aksoy ilk uzatmanın son topunda üçlükle skoru yeniden eşitledi. İkinci uzatmada takımının 14 sayısının 9'unu tek başına attı. Geceyi 51 sayı, 8 ribaund ve 7 asistle tamamladı. Takımı bu sonuçla konferansta üçüncü sıraya çıktı.",
+       "community": {
+        "summary": "Başlıkların tamamı 51 sayılık performansa ayrılmış. Birkaç kullanıcı, 49 dakika sahada kalmasının sakatlık riski yarattığını söylüyor.",
+        "sentiment": "olumlu",
+        "from": "r/nba"
+       },
+       "source": {
+        "name": "Örnek Basket",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-13T06:20:00+03:00",
+       "importance": 8,
+       "readMinutes": 2
+      },
+      {
+       "id": "a005",
+       "title": "Yıldız guarda ayak bileğinden üç hafta ara",
+       "short": "Marcus Bell'in MR sonucunda ikinci derece burkulma çıktı.",
+       "long": "Bell, salı günkü maçın üçüncü çeyreğinde rakibinin ayağına basmıştı. Kulüp MR sonucunda ikinci derece burkulma tespit edildiğini açıkladı. Oyuncunun en az üç hafta sahalardan uzak kalması bekleniyor. Bu sürede ilk beşte çaylak guard görev alacak.",
+       "source": {
+        "name": "Örnek Basket",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T20:05:00+03:00",
+       "importance": 6,
+       "readMinutes": 1
+      },
+      {
+       "id": "a006",
+       "title": "Takas dönemi için ilk büyük iddia",
+       "short": "Söylentiye göre iki batı takımı, üç oyunculu bir takas üzerinde görüşüyor.",
+       "long": "Söylentiye göre görüşmeler geçen hafta başladı. Anlaşmanın iki ilk tur draft hakkını da içerdiği iddia ediliyor. Kulüplerden resmi bir açıklama gelmedi. Takas döneminin bitimine iki ay var.",
+       "community": {
+        "summary": "Kullanıcılar iddiaya temkinli yaklaşıyor ve kaynağın geçmiş haberlerini hatırlatıyor.",
+        "sentiment": "karışık",
+        "from": "r/nba"
+       },
+       "source": {
+        "name": "Örnek Spor",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T17:30:00+03:00",
+       "importance": 5,
+       "readMinutes": 2
+      }
+     ]
+    },
+    {
+     "id": "futbol",
+     "title": "Futbol",
+     "articles": [
+      {
+       "id": "a007",
+       "title": "Derbide kazanan yok: 2-2",
+       "short": "Ev sahibi 85. dakikaya kadar önde götürdüğü maçta beraberliği duran toptan verdi.",
+       "long": "İlk yarı ev sahibinin 2-0 üstünlüğüyle kapandı. Konuk ekip ikinci yarının başında yaptığı iki değişiklikle oyunu dengeledi. Farkı 71. dakikada bire indirdi, 85. dakikada köşe vuruşundan beraberliği yakaladı. İki teknik direktör de maç sonunda hakem yönetimini eleştirmedi. Zirvedeki puan farkı böylece üçte kaldı.",
+       "community": {
+        "summary": "Ev sahibi taraftarlar ikinci yarıdaki geri çekilmeye tepkili. Tarafsız kullanıcılar maçı sezonun en iyi derbisi olarak anıyor.",
+        "sentiment": "karışık",
+        "from": "r/soccer"
+       },
+       "source": {
+        "name": "Örnek Futbol",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T22:15:00+03:00",
+       "importance": 7,
+       "readMinutes": 2
+      },
+      {
+       "id": "a008",
+       "title": "Ara transferde sol bek için imza an meselesi",
+       "short": "İddiaya göre kulüpler bonservis bedelinde anlaştı, sağlık kontrolü hafta sonu yapılacak.",
+       "long": "İddiaya göre bonservis bedeli 9 milyon avro artı bonuslar. Oyuncunun üç buçuk yıllık sözleşmeye sıcak baktığı belirtiliyor. Sağlık kontrolünün hafta sonu yapılması planlanıyor. Transfer ancak ocak ayında tescil edilebilecek.",
+       "source": {
+        "name": "Örnek Futbol",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T19:10:00+03:00",
+       "importance": 6,
+       "readMinutes": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teknoloji",
+   "title": "Teknoloji",
+   "summary": "Motor tarafında küçük ama mobil geliştiriciyi ilgilendiren bir bakım sürümü var. Genel gündemde pil ve tarayıcı haberleri öne çıkıyor.",
+   "subsections": [
+    {
+     "id": "godot",
+     "title": "Godot ve oyun geliştirme",
+     "articles": [
+      {
+       "id": "a009",
+       "title": "Bakım sürümü yayında: mobil dokunma hataları giderildi",
+       "short": "Yeni bakım sürümü, kaydırma alanlarındaki dokunma gecikmesini ve Android'de klavye kapanınca oluşan boşluğu düzeltiyor.",
+       "long": "Sürüm yeni özellik getirmiyor, yalnızca hata düzeltiyor. Kaydırma alanlarında dokunmanın geç algılanması giderildi. Android'de klavye kapandıktan sonra kalan boş alan düzeltildi. Ekip, mobil proje geliştirenlere güncellemeyi öneriyor. Projeyi yükseltmeden önce yedek almak yine de iyi fikir.",
+       "community": {
+        "summary": "Mobil geliştiriciler güncellemeden memnun. Birkaç kişi eski eklentilerde uyarı çıktığını, yeniden derlemeyle düzeldiğini yazıyor.",
+        "sentiment": "olumlu",
+        "from": "r/godot"
+       },
+       "source": {
+        "name": "Örnek Motor",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T16:00:00+03:00",
+       "importance": 8,
+       "readMinutes": 2
+      },
+      {
+       "id": "a010",
+       "title": "Diyalog eklentisine görsel düğüm düzenleyici geldi",
+       "short": "Ücretsiz eklenti artık dallanan konuşmaları düğümlerle kurmaya izin veriyor.",
+       "long": "Eklentinin yeni sürümü metin dosyalarının yanında görsel düzenleyici de sunuyor. Dallar sürüklenerek bağlanabiliyor. Çeviri dosyaları CSV olarak dışa aktarılıyor. Eski projeler tek tıkla dönüştürülebiliyor.",
+       "source": {
+        "name": "Örnek Geliştirici",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T13:45:00+03:00",
+       "importance": 5,
+       "readMinutes": 2
+      },
+      {
+       "id": "a011",
+       "title": "Tek kişilik ekip ilk ayında 40 bin kopya sattı",
+       "short": "Geliştirici, satışların yarısının oynanabilir demodan geldiğini anlattı.",
+       "long": "Geliştirici ilk ay rakamlarını ayrıntılı bir yazıyla paylaştı. Satışların yarısının demoyu oynayanlardan geldiğini söylüyor. En çok zamanı kontrolcü desteğine harcamış. Bir sonraki projede yerelleştirmeye daha erken başlayacağını ekliyor.",
+       "community": {
+        "summary": "Yorumlarda demo süresinin ne kadar olması gerektiği tartışılıyor. Baskın görüş 30 ila 45 dakika.",
+        "sentiment": "olumlu",
+        "from": "r/gamedev"
+       },
+       "source": {
+        "name": "Örnek Geliştirici",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T11:20:00+03:00",
+       "importance": 6,
+       "readMinutes": 3
+      }
+     ]
+    },
+    {
+     "id": "genel",
+     "title": "Genel teknoloji",
+     "articles": [
+      {
+       "id": "a012",
+       "title": "Yeni pil hücresi on dakikada yüzde 80 doluyor",
+       "short": "Laboratuvar sonuçları umut verici, seri üretim için en erken 2029 konuşuluyor.",
+       "long": "Araştırma ekibi sonuçları hakemli bir dergide yayımladı. Hücre on dakikada yüzde 80 doluluğa ulaşıyor. Bin döngü sonunda kapasite kaybı yüzde altıda kalmış. Ekip maliyetin henüz yüksek olduğunu kabul ediyor. Seri üretim için en erken 2029 hedefleniyor.",
+       "community": {
+        "summary": "Kullanıcılar laboratuvar haberlerinin ürüne dönüşme oranını sorguluyor.",
+        "sentiment": "karışık",
+        "from": "r/technology"
+       },
+       "source": {
+        "name": "Örnek Teknoloji",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T15:10:00+03:00",
+       "importance": 6,
+       "readMinutes": 2
+      },
+      {
+       "id": "a013",
+       "title": "Tarayıcılar ortak bir gizlilik ayarında anlaştı",
+       "short": "Çerez pencerelerini tek tercihle kapatan standart önümüzdeki yıl geliyor.",
+       "long": "Dört büyük tarayıcı üreticisi ortak bir taslak yayımladı. Kullanıcı tercihini bir kez yapacak, siteler bunu otomatik okuyacak. Sitelerin uyması bazı bölgelerde yasal zorunluluk olabilir. İlk destek 2027'nin ikinci yarısında bekleniyor.",
+       "source": {
+        "name": "Örnek Teknoloji",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T12:30:00+03:00",
+       "importance": 5,
+       "readMinutes": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oyun",
+   "title": "Oyun",
+   "summary": "Yılın son büyük tanıtım gecesinden üç duyuru çıktı. İnceleme tarafında ise güçlü bir bağımsız oyun ve teknik sorunlarla gelen büyük bir yapım var.",
+   "subsections": [
+    {
+     "id": "duyurular",
+     "title": "Duyurular ve tanıtımlar",
+     "articles": [
+      {
+       "id": "a014",
+       "title": "Kızıl Kıyı duyuruldu: açık denizde geçen hayatta kalma oyunu",
+       "short": "Dört kişiye kadar eşli oynanan oyun 2027 sonbaharında PC ve konsollara geliyor.",
+       "long": "Kızıl Kıyı, batık bir takımada çevresinde geçiyor. Oyuncular gemilerini parça parça kurup fırtınalara dayanmaya çalışıyor. Oyun tek başına ya da dört kişiye kadar eşli oynanabiliyor. Kapalı testin ilkbaharda başlaması planlanıyor. Çıkış için 2027 sonbaharı verildi.",
+       "community": {
+        "summary": "Fragmanın görselliği beğenilmiş. En çok sorulan soru, eşli oyunun çevrimdışı çalışıp çalışmayacağı.",
+        "sentiment": "olumlu",
+        "from": "r/Games"
+       },
+       "source": {
+        "name": "Örnek Oyun",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-13T04:30:00+03:00",
+       "importance": 8,
+       "readMinutes": 2
+      },
+      {
+       "id": "a015",
+       "title": "Taktik serisi sekiz yıl sonra dönüyor",
+       "short": "Yeni oyunun ilk fragmanı yayınlandı, sıra tabanlı yapı korunuyor.",
+       "long": "Stüdyo, serinin sıra tabanlı yapısının korunduğunu vurguladı. Yeni oyunda kalıcı üs yönetimi var. Görevler elle tasarlanmış, rastgele harita bulunmuyor. Çıkış tarihi verilmedi.",
+       "source": {
+        "name": "Örnek Oyun",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-13T03:50:00+03:00",
+       "importance": 7,
+       "readMinutes": 2
+      },
+      {
+       "id": "a016",
+       "title": "Korku oyunu Fener, 14 Şubat'ta çıkıyor",
+       "short": "Demosu bugün yayınlandı, kayıtlar tam sürüme aktarılacak.",
+       "long": "Fener terk edilmiş bir deniz fenerinde geçen kısa bir korku oyunu. Geliştirici oynanış süresini beş saat olarak veriyor. Demo ilk bölümün tamamını içeriyor. Demodaki kayıtlar tam sürüme aktarılacak.",
+       "source": {
+        "name": "Örnek Oyun",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T20:15:00+03:00",
+       "importance": 5,
+       "readMinutes": 1
+      }
+     ]
+    },
+    {
+     "id": "etkinlikler",
+     "title": "Etkinlikler",
+     "articles": [
+      {
+       "id": "a017",
+       "title": "Ödül gecesinde yılın oyunu belli oldu",
+       "short": "Küçük bir ekibin rol yapma oyunu, bütçesi kat kat büyük rakiplerini geride bıraktı.",
+       "long": "Yılın oyunu ödülünü 22 kişilik bir ekibin rol yapma oyunu aldı. Oyun geceden toplam dört ödülle ayrıldı. Yönetmen konuşmasında ekibin ilk prototipi evde yaptığını anlattı. Törende on yedi yeni oyun tanıtıldı.",
+       "community": {
+        "summary": "Sonuç genel olarak haklı bulunuyor. Eleştiriler reklam aralarının uzunluğunda toplanıyor.",
+        "sentiment": "olumlu",
+        "from": "r/Games"
+       },
+       "source": {
+        "name": "Örnek Oyun",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-13T06:45:00+03:00",
+       "importance": 9,
+       "readMinutes": 3
+      },
+      {
+       "id": "a018",
+       "title": "Demo festivalinin tarihi açıklandı",
+       "short": "Şubat festivali için oyun başvuruları 5 Ocak'ta kapanıyor.",
+       "long": "Festival şubat ayının son haftasında yapılacak. Başvurular 5 Ocak'ta kapanıyor. Her oyun festivale yalnızca bir kez katılabiliyor. Geçen yılki festivalde iki binden fazla demo yer almıştı.",
+       "source": {
+        "name": "Örnek Oyun",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T14:00:00+03:00",
+       "importance": 5,
+       "readMinutes": 1
+      }
+     ]
+    },
+    {
+     "id": "incelemeler",
+     "title": "İncelemeler ve yorumlar",
+     "articles": [
+      {
+       "id": "a019",
+       "title": "Tuz Yolu: 91 puanla yılın sürprizi",
+       "short": "Eleştirmenler hikâyeyi ve müziği övüyor, kullanıcı yorumları yüzde 94 olumlu.",
+       "long": "Tuz Yolu 46 incelemenin ortalamasında 91 puan aldı. İyi yorumlar hikâyenin sonunu ve müzikleri öne çıkarıyor. Kötü yorumların çoğu haritanın okunaksızlığından şikâyetçi. Kullanıcı incelemelerinin yüzde 94'ü olumlu. Oyun ortalama 18 saat sürüyor.",
+       "community": {
+        "summary": "Oynayanlar sonunu bozmadan öneriyor. Harita eleştirisi burada da tekrar ediyor.",
+        "sentiment": "olumlu",
+        "from": "r/Games"
+       },
+       "source": {
+        "name": "Örnek İnceleme",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T18:00:00+03:00",
+       "importance": 7,
+       "readMinutes": 2
+      },
+      {
+       "id": "a020",
+       "title": "Demir Şafak teknik sorunlarla çıktı",
+       "short": "PC sürümünde kare hızı düşüşleri var, kullanıcı yorumları yüzde 48 olumlu.",
+       "long": "İncelemeler dövüş sistemini beğeniyor ama PC sürümünü önermiyor. Güçlü sistemlerde bile kare hızı düşüyor. Stüdyo ilk yamanın hafta sonu geleceğini açıkladı. Konsol sürümlerinde belirgin bir sorun bildirilmedi.",
+       "community": {
+        "summary": "İade isteyenlerin sayısı yüksek. Bazı kullanıcılar gölge ayarını düşürmenin sorunu azalttığını yazıyor.",
+        "sentiment": "olumsuz",
+        "from": "r/pcgaming"
+       },
+       "source": {
+        "name": "Örnek İnceleme",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T19:20:00+03:00",
+       "importance": 6,
+       "readMinutes": 2
+      }
+     ]
+    },
+    {
+     "id": "topluluk",
+     "title": "Topluluk",
+     "articles": [
+      {
+       "id": "a021",
+       "title": "Günün tartışması: oyunlar fazla mı uzun?",
+       "short": "Binlerce yorum alan başlıkta yetişkin oyuncular kısa oyunları savunuyor.",
+       "long": "Tartışma, 100 saatlik bir oyunu yarıda bırakan bir kullanıcının yazısıyla başladı. Çok sayıda oyuncu 10 ila 20 saatlik oyunları tercih ettiğini söylüyor. Karşı görüştekiler uzun oyunların fiyatını hak ettiğini düşünüyor. Geliştiriciler de içerik hedeflerinin baskısını anlattı.",
+       "community": {
+        "summary": "Baskın görüş kısa ve bitirilebilir oyunlardan yana. Tartışma fiyat ve süre ilişkisinde düğümleniyor.",
+        "sentiment": "karışık",
+        "from": "r/gaming"
+       },
+       "source": {
+        "name": "Reddit",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T16:40:00+03:00",
+       "importance": 5,
+       "readMinutes": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dunya",
+   "title": "Dünya",
+   "summary": "İklim görüşmelerinde uzatma kararı çıktı, kuzeyde fırtına ulaşımı durdurdu.",
+   "subsections": [
+    {
+     "id": "gundem",
+     "title": "Karışık gündem",
+     "articles": [
+      {
+       "id": "a022",
+       "title": "İklim görüşmeleri bir gün uzatıldı",
+       "short": "Taraflar finansman maddesinde anlaşamadı, yeni taslak bu akşam bekleniyor.",
+       "long": "Görüşmelerin dün bitmesi planlanıyordu. Taraflar finansman maddesinin süresi ve miktarında anlaşamadı. Ev sahibi ülke yeni bir taslak hazırlıyor. Taslağın bu akşam dağıtılması bekleniyor. Anlaşma çıkmazsa konu haziran toplantısına kalacak.",
+       "community": {
+        "summary": "Yorumlar sonuç konusunda karamsar.",
+        "sentiment": "olumsuz",
+        "from": "r/worldnews"
+       },
+       "source": {
+        "name": "Örnek Ajans",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T23:30:00+03:00",
+       "importance": 7,
+       "readMinutes": 2
+      },
+      {
+       "id": "a023",
+       "title": "Kuzeyde fırtına: yüzlerce uçuş iptal",
+       "short": "Üç ülkede havalimanları geceyi kapalı geçirdi, seferler öğleden sonra başlayacak.",
+       "long": "Rüzgârın hızı kıyı kesimlerinde saatte 130 kilometreyi aştı. Üç ülkede havalimanları gece boyunca kapalı kaldı. Yaklaşık 80 bin evde elektrik kesildi. Yetkililer can kaybı bildirilmediğini açıkladı.",
+       "source": {
+        "name": "Örnek Ajans",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-13T05:15:00+03:00",
+       "importance": 6,
+       "readMinutes": 1
+      },
+      {
+       "id": "a024",
+       "title": "Derin denizde yeni bir mercan resifi bulundu",
+       "short": "Araştırmacılar resifin yaklaşık üç kilometre uzunluğunda olduğunu söylüyor.",
+       "long": "Resif 900 metre derinlikte keşfedildi. Uzunluğunun üç kilometreye yaklaştığı tahmin ediliyor. Bölgede daha önce kayda geçmemiş türler görüntülendi. Ekip alanın koruma altına alınması için başvurdu.",
+       "source": {
+        "name": "Örnek Bilim",
+        "url": "https://example.com/ornek-haber"
+       },
+       "publishedAt": "2026-12-12T10:50:00+03:00",
+       "importance": 5,
+       "readMinutes": 2
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

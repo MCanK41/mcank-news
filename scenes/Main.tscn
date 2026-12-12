@@ -1,0 +1,142 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/Main.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/FrontPage.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/SectionPage.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://scenes/Archive.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://scenes/SettingsPage.tscn" id="5"]
+[ext_resource type="Texture2D" path="res://icons/front.svg" id="6"]
+[ext_resource type="Texture2D" path="res://icons/sections.svg" id="7"]
+[ext_resource type="Texture2D" path="res://icons/archive.svg" id="8"]
+[ext_resource type="Texture2D" path="res://icons/settings.svg" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/ArticlePage.tscn" id="10"]
+
+[node name="Main" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_type_variation = &"PageBack"
+
+[node name="Safe" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Layout" type="VBoxContainer" parent="Safe"]
+unique_name_in_owner = true
+mouse_filter = 2
+
+[node name="Pages" type="Control" parent="Safe/Layout"]
+size_flags_vertical = 3
+mouse_filter = 2
+clip_contents = true
+
+[node name="FrontPage" parent="Safe/Layout/Pages" instance=ExtResource("2")]
+unique_name_in_owner = true
+layout_mode = 1
+
+[node name="SectionPage" parent="Safe/Layout/Pages" instance=ExtResource("3")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="Archive" parent="Safe/Layout/Pages" instance=ExtResource("4")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="SettingsPage" parent="Safe/Layout/Pages" instance=ExtResource("5")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+
+[node name="Toast" type="PanelContainer" parent="Safe/Layout/Pages"]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 2
+theme_type_variation = &"Notice"
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_vertical = 0
+
+[node name="ToastText" type="Label" parent="Safe/Layout/Pages/Toast"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"Setting"
+
+[node name="NavBar" type="PanelContainer" parent="Safe/Layout"]
+theme_type_variation = &"NavBar"
+
+[node name="NavRow" type="HBoxContainer" parent="Safe/Layout/NavBar"]
+
+[node name="NavFront" type="Button" parent="Safe/Layout/NavBar/NavRow"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 60)
+theme_type_variation = &"NavButton"
+text = "Bugün"
+icon = ExtResource("6")
+toggle_mode = true
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="NavSections" type="Button" parent="Safe/Layout/NavBar/NavRow"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 60)
+theme_type_variation = &"NavButton"
+text = "Bölümler"
+icon = ExtResource("7")
+toggle_mode = true
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="NavArchive" type="Button" parent="Safe/Layout/NavBar/NavRow"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 60)
+theme_type_variation = &"NavButton"
+text = "Arşiv"
+icon = ExtResource("8")
+toggle_mode = true
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="NavSettings" type="Button" parent="Safe/Layout/NavBar/NavRow"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+custom_minimum_size = Vector2(0, 60)
+theme_type_variation = &"NavButton"
+text = "Ayarlar"
+icon = ExtResource("9")
+toggle_mode = true
+icon_alignment = 1
+vertical_icon_alignment = 0
+
+[node name="ArticlePage" parent="Safe" instance=ExtResource("10")]
+unique_name_in_owner = true
+visible = false

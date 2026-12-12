@@ -1,0 +1,70 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/MatchCard.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/RemoteImage.gd" id="2"]
+
+[node name="MatchCard" type="PanelContainer"]
+script = ExtResource("1")
+mouse_filter = 1
+theme_type_variation = &"MatchCard"
+custom_minimum_size = Vector2(176, 0)
+
+[node name="Box" type="VBoxContainer" parent="."]
+mouse_filter = 2
+theme_override_constants/separation = 7
+
+[node name="League" type="Label" parent="Box"]
+unique_name_in_owner = true
+theme_type_variation = &"Meta"
+text_overrun_behavior = 3
+clip_text = true
+
+[node name="Home" type="HBoxContainer" parent="Box"]
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="HomeLogo" type="TextureRect" parent="Box/Home"]
+script = ExtResource("2")
+mouse_filter = 2
+unique_name_in_owner = true
+custom_minimum_size = Vector2(20, 20)
+size_flags_vertical = 4
+is_logo = true
+
+[node name="HomeName" type="Label" parent="Box/Home"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+theme_type_variation = &"TeamName"
+text_overrun_behavior = 3
+clip_text = true
+
+[node name="HomeScore" type="Label" parent="Box/Home"]
+unique_name_in_owner = true
+theme_type_variation = &"TeamNameBold"
+
+[node name="Away" type="HBoxContainer" parent="Box"]
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="AwayLogo" type="TextureRect" parent="Box/Away"]
+script = ExtResource("2")
+mouse_filter = 2
+unique_name_in_owner = true
+custom_minimum_size = Vector2(20, 20)
+size_flags_vertical = 4
+is_logo = true
+
+[node name="AwayName" type="Label" parent="Box/Away"]
+unique_name_in_owner = true
+size_flags_horizontal = 3
+theme_type_variation = &"TeamName"
+text_overrun_behavior = 3
+clip_text = true
+
+[node name="AwayScore" type="Label" parent="Box/Away"]
+unique_name_in_owner = true
+theme_type_variation = &"TeamNameBold"
+
+[node name="State" type="Label" parent="Box"]
+unique_name_in_owner = true
+theme_type_variation = &"Meta"

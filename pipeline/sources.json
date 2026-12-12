@@ -1,0 +1,160 @@
+{
+  "_aciklama": "Yeni kaynak = ilgili alt bölümün feeds listesine bir satır. include: bu kelimelerden biri geçmeyen haber alınmaz. exclude: başlığında bu kelime geçen alınmaz. focus: öne çıkarılacak konular. max: sayıya girecek en fazla haber. titleInclude / titleExclude: alt bölümün bütün kaynaklarında başlık süzgeci. early: haberleri komşu alt bölümlerden önce seçer.",
+  "sections": [
+    {
+      "id": "spor", "title": "Spor",
+      "subsections": [
+        {
+          "id": "nba", "title": "NBA", "max": 16, "scores": "nba",
+          "focus": [{"label": "Rockets", "keywords": ["şengün", "sengun", "rockets", "houston"]}],
+          "note": "Okuyucunun bir numaralı konusu Alperen Şengün ve Houston Rockets. Onlarla ilgili her gelişmeyi ayrı haber yap, rakamları eksiksiz ver.",
+          "feeds": [
+            {"name": "NTV Spor", "url": "https://www.ntvspor.net/rss/kategori/basketbol", "lang": "tr", "include": ["nba", "şengün", "rockets", "lakers", "celtics", "warriors"]},
+            {"name": "Fotomaç", "url": "https://www.fotomac.com.tr/rss/basketbol.xml", "lang": "tr", "include": ["nba", "şengün", "rockets", "lakers", "celtics", "warriors"]},
+            {"name": "Eurohoops", "url": "https://www.eurohoops.net/tr/feed/", "lang": "tr", "include": ["nba", "şengün", "rockets", "lakers", "celtics", "warriors"]},
+            {"name": "TrendBasket", "url": "https://www.trendbasket.net/feed/", "lang": "tr", "include": ["nba", "şengün", "rockets"]},
+            {"name": "ESPN", "url": "https://www.espn.com/espn/rss/nba/news", "lang": "en"},
+            {"name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/nba/", "lang": "en"},
+            {"name": "The Dream Shake", "url": "https://www.thedreamshake.com/rss/index.xml", "lang": "en"},
+            {"name": "Space City Scoop", "url": "https://www.spacecityscoop.com/feed/", "lang": "en"}
+          ],
+          "searches": ["Alperen Şengün", "Houston Rockets"],
+          "reddit": ["nba", "rockets"]
+        },
+        {
+          "id": "futbol", "title": "Futbol", "max": 16, "scores": "futbol",
+          "focus": [{"label": "Galatasaray", "keywords": ["galatasaray", "cimbom", "okan buruk", "rams park"]}],
+          "note": "Okuyucu Galatasaraylı. Galatasaray haberlerini (maç, transfer, sakatlık, kadro, açıklama) öne al ve ayrıntılı yaz. Sonra Süper Lig, milli takım ve Avrupa.",
+          "feeds": [
+            {"name": "A Spor", "url": "https://www.aspor.com.tr/rss/galatasaray.xml", "lang": "tr"},
+            {"name": "Fotomaç", "url": "https://www.fotomac.com.tr/rss/galatasaray.xml", "lang": "tr"},
+            {"name": "Sabah", "url": "https://www.sabah.com.tr/rss/galatasaray.xml", "lang": "tr"},
+            {"name": "NTV Spor", "url": "https://www.ntvspor.net/rss/kategori/futbol", "lang": "tr"},
+            {"name": "TRT Haber", "url": "https://www.trthaber.com/spor_articles.rss", "lang": "tr", "exclude": ["basketbol", "voleybol", "güreş", "tenis", "formula", "hentbol", "nba"]},
+            {"name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/football/rss.xml", "lang": "en"},
+            {"name": "ESPN", "url": "https://www.espn.com/espn/rss/soccer/news", "lang": "en"}
+          ],
+          "searches": ["Galatasaray transfer"],
+          "reddit": ["soccer", "galatasaray"]
+        },
+        {
+          "id": "ufc", "title": "UFC", "max": 12, "scores": "ufc",
+          "note": "Gece sonuçları, maç anlaşmaları, sözlü atışmalar, gündem olan paylaşımlar ve magazin.",
+          "feeds": [
+            {"name": "MMA Fighting", "url": "https://www.mmafighting.com/rss/index.xml", "lang": "en"},
+            {"name": "MMA Mania", "url": "https://www.mmamania.com/rss/index.xml", "lang": "en"},
+            {"name": "ESPN", "url": "https://www.espn.com/espn/rss/mma/news", "lang": "en"},
+            {"name": "MMA Weekly", "url": "https://www.mmaweekly.com/feed", "lang": "en"},
+            {"name": "Sherdog", "url": "https://www.sherdog.com/rss/news.xml", "lang": "en"},
+            {"name": "Cageside Press", "url": "https://cagesidepress.com/feed/", "lang": "en"}
+          ],
+          "searches": ["UFC"],
+          "reddit": ["MMA", "ufc"]
+        }
+      ]
+    },
+    {
+      "id": "oyun", "title": "Oyun",
+      "subsections": [
+        {
+          "id": "duyurular", "title": "Duyurular", "max": 14,
+          "note": "Yeni oyun duyuruları, fragmanlar, çıkış tarihleri, büyük güncellemeler. İnceleme yazılarını alma.",
+          "feeds": [
+            {"name": "IGN Türkiye", "url": "https://tr.ign.com/feed.xml", "lang": "tr"},
+            {"name": "IGN", "url": "https://feeds.ign.com/ign/games-all", "lang": "en"},
+            {"name": "VGC", "url": "https://www.videogameschronicle.com/feed/", "lang": "en"},
+            {"name": "Gematsu", "url": "https://www.gematsu.com/feed", "lang": "en"},
+            {"name": "GameSpot", "url": "https://www.gamespot.com/feeds/news/", "lang": "en"},
+            {"name": "Eurogamer", "url": "https://www.eurogamer.net/feed", "lang": "en"},
+            {"name": "PC Gamer", "url": "https://www.pcgamer.com/rss/", "lang": "en"},
+            {"name": "Rock Paper Shotgun", "url": "https://www.rockpapershotgun.com/feed", "lang": "en"}
+          ],
+          "reddit": ["Games", "pcgaming"]
+        },
+        {
+          "id": "incelemeler", "title": "İncelemeler", "max": 10, "early": true,
+          "note": "Oyun incelemeleri. Verilen puanı, iyi yorumları ve kötü yorumları ayrı ayrı belirt.",
+          "titleInclude": ["review", "inceleme"],
+          "titleExclude": ["hardware", "laptop", "monitor", "keyboard", "headset", "mouse", "chair"],
+          "feeds": [
+            {"name": "IGN", "url": "https://feeds.ign.com/ign/games-all", "lang": "en"},
+            {"name": "Eurogamer", "url": "https://www.eurogamer.net/feed", "lang": "en"},
+            {"name": "Rock Paper Shotgun", "url": "https://www.rockpapershotgun.com/feed", "lang": "en"},
+            {"name": "PC Gamer", "url": "https://www.pcgamer.com/rss/", "lang": "en"},
+            {"name": "GameSpot", "url": "https://www.gamespot.com/feeds/news/", "lang": "en"},
+            {"name": "IGN Türkiye", "url": "https://tr.ign.com/feed.xml", "lang": "tr"}
+          ]
+        },
+        {
+          "id": "etkinlikler", "title": "Etkinlikler", "max": 10, "early": true,
+          "note": "The Game Awards, Summer Game Fest, Steam Next Fest, Gamescom ve benzeri etkinlikler.",
+          "titleInclude": ["game awards", "summer game fest", "next fest", "gamescom", "state of play", "nintendo direct", "xbox showcase", "steam sale", "steam indirim"],
+          "feeds": [
+            {"name": "IGN Türkiye", "url": "https://tr.ign.com/feed.xml", "lang": "tr"},
+            {"name": "IGN", "url": "https://feeds.ign.com/ign/games-all", "lang": "en"},
+            {"name": "VGC", "url": "https://www.videogameschronicle.com/feed/", "lang": "en"},
+            {"name": "GameSpot", "url": "https://www.gamespot.com/feeds/news/", "lang": "en"},
+            {"name": "Eurogamer", "url": "https://www.eurogamer.net/feed", "lang": "en"},
+            {"name": "PC Gamer", "url": "https://www.pcgamer.com/rss/", "lang": "en"},
+            {"name": "Game Developer", "url": "https://www.gamedeveloper.com/rss.xml", "lang": "en"}
+          ],
+          "searches": ["\"The Game Awards\"", "Steam Next Fest"]
+        }
+      ]
+    },
+    {
+      "id": "teknoloji", "title": "Teknoloji",
+      "subsections": [
+        {
+          "id": "godot", "title": "Godot ve oyun geliştirme", "max": 10,
+          "focus": [{"label": "Godot", "keywords": ["godot"]}],
+          "note": "Okuyucu Godot ile oyun geliştiriyor. Godot sürümleri, eklentiler, mağaza ve sektör haberleri; geliştiriciyi nasıl etkilediğini belirt.",
+          "feeds": [
+            {"name": "Godot Engine", "url": "https://godotengine.org/rss.xml", "lang": "en"},
+            {"name": "Godot GitHub", "url": "https://github.com/godotengine/godot/releases.atom", "lang": "en"},
+            {"name": "Game Developer", "url": "https://www.gamedeveloper.com/rss.xml", "lang": "en"},
+            {"name": "GamesIndustry.biz", "url": "https://www.gamesindustry.biz/feed", "lang": "en"},
+            {"name": "80 Level", "url": "https://80.lv/feed/", "lang": "en"}
+          ],
+          "reddit": ["godot", "gamedev"]
+        },
+        {
+          "id": "genel", "title": "Genel teknoloji", "max": 12,
+          "note": "Kısa ve seçili teknoloji haberleri. Reklam, indirim ve kampanya haberlerini ele.",
+          "feeds": [
+            {"name": "Webrazzi", "url": "https://webrazzi.com/feed/", "lang": "tr"},
+            {"name": "Webtekno", "url": "https://www.webtekno.com/rss.xml", "lang": "tr"},
+            {"name": "DonanımHaber", "url": "https://www.donanimhaber.com/rss/tum/", "lang": "tr"},
+            {"name": "TRT Haber", "url": "https://www.trthaber.com/bilim_teknoloji_articles.rss", "lang": "tr"},
+            {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "lang": "en"},
+            {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "lang": "en"}
+          ],
+          "reddit": ["technology"]
+        }
+      ]
+    },
+    {
+      "id": "dunya", "title": "Gündem",
+      "subsections": [
+        {
+          "id": "dunya", "title": "Dünya", "max": 10,
+          "feeds": [
+            {"name": "TRT Haber", "url": "https://www.trthaber.com/dunya_articles.rss", "lang": "tr"},
+            {"name": "BBC Türkçe", "url": "https://feeds.bbci.co.uk/turkce/rss.xml", "lang": "tr"},
+            {"name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "lang": "en"},
+            {"name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml", "lang": "en"}
+          ],
+          "reddit": ["worldnews"]
+        },
+        {
+          "id": "turkiye", "title": "Türkiye", "max": 10,
+          "note": "Günlük hayatı etkileyen gelişmeler önce. Tarafsız bir dille yaz.",
+          "feeds": [
+            {"name": "TRT Haber", "url": "https://www.trthaber.com/manset_articles.rss", "lang": "tr"},
+            {"name": "TRT Haber", "url": "https://www.trthaber.com/gundem_articles.rss", "lang": "tr"}
+          ]
+        }
+      ]
+    }
+  ]
+}

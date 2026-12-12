@@ -1,0 +1,124 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/pages/SettingsPage.gd" id="1"]
+
+[node name="SettingsPage" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+scroll_deadzone = 8
+
+[node name="Margin" type="MarginContainer" parent="Scroll"]
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 32
+
+[node name="Content" type="VBoxContainer" parent="Scroll/Margin"]
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="Title" type="Label" parent="Scroll/Margin/Content"]
+theme_type_variation = &"PageTitle"
+text = "Ayarlar"
+
+[node name="ThemeBox" type="PanelContainer" parent="Scroll/Margin/Content"]
+mouse_filter = 1
+theme_type_variation = &"Card"
+
+[node name="ThemeTexts" type="VBoxContainer" parent="Scroll/Margin/Content/ThemeBox"]
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="ThemeLabel" type="Label" parent="Scroll/Margin/Content/ThemeBox/ThemeTexts"]
+theme_type_variation = &"Kicker"
+text = "Tema"
+
+[node name="ThemeChoices" type="HBoxContainer" parent="Scroll/Margin/Content/ThemeBox/ThemeTexts"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Contrast" type="VBoxContainer" parent="Scroll/Margin/Content/ThemeBox/ThemeTexts"]
+unique_name_in_owner = true
+mouse_filter = 2
+
+[node name="SizeBox" type="PanelContainer" parent="Scroll/Margin/Content"]
+mouse_filter = 1
+theme_type_variation = &"Card"
+
+[node name="SizeTexts" type="VBoxContainer" parent="Scroll/Margin/Content/SizeBox"]
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="SizeLabel" type="Label" parent="Scroll/Margin/Content/SizeBox/SizeTexts"]
+theme_type_variation = &"Kicker"
+text = "Yazı boyutu"
+
+[node name="SizeChoices" type="HBoxContainer" parent="Scroll/Margin/Content/SizeBox/SizeTexts"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="SampleText" type="Label" parent="Scroll/Margin/Content/SizeBox/SizeTexts"]
+autowrap_mode = 3
+theme_type_variation = &"Body"
+text = "Haberler bu boyutta görünür."
+
+[node name="SectionsBox" type="PanelContainer" parent="Scroll/Margin/Content"]
+mouse_filter = 1
+theme_type_variation = &"Card"
+
+[node name="SectionsTexts" type="VBoxContainer" parent="Scroll/Margin/Content/SectionsBox"]
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="SectionsLabel" type="Label" parent="Scroll/Margin/Content/SectionsBox/SectionsTexts"]
+theme_type_variation = &"Kicker"
+text = "Bölümler"
+
+[node name="Sections" type="VBoxContainer" parent="Scroll/Margin/Content/SectionsBox/SectionsTexts"]
+unique_name_in_owner = true
+mouse_filter = 2
+
+[node name="HoursBox" type="PanelContainer" parent="Scroll/Margin/Content"]
+mouse_filter = 1
+theme_type_variation = &"Card"
+
+[node name="HoursTexts" type="VBoxContainer" parent="Scroll/Margin/Content/HoursBox"]
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="HoursLabel" type="Label" parent="Scroll/Margin/Content/HoursBox/HoursTexts"]
+theme_type_variation = &"Kicker"
+text = "Sayı saatleri"
+
+[node name="Hours" type="VBoxContainer" parent="Scroll/Margin/Content/HoursBox/HoursTexts"]
+unique_name_in_owner = true
+mouse_filter = 2
+
+[node name="HoursHint" type="Label" parent="Scroll/Margin/Content/HoursBox/HoursTexts"]
+autowrap_mode = 3
+theme_type_variation = &"Hint"
+text = "Uygulama bu saatlerden sonra ilk açıldığında yeni sayıyı kendisi alır. Üretim 07:20 ve 19:20'de başlar."
+
+[node name="Version" type="Label" parent="Scroll/Margin/Content"]
+unique_name_in_owner = true
+horizontal_alignment = 1
+theme_type_variation = &"Hint"

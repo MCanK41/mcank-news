@@ -1,0 +1,150 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/pages/SectionPage.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/SwipeDetector.gd" id="2"]
+
+[node name="SectionPage" type="Control"]
+script = ExtResource("1")
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Swipe" type="Node" parent="." node_paths=PackedStringArray("area")]
+script = ExtResource("2")
+unique_name_in_owner = true
+area = NodePath("../Layout/Body")
+
+[node name="Layout" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Bar" type="PanelContainer" parent="Layout"]
+theme_type_variation = &"Bar"
+
+[node name="BarBox" type="VBoxContainer" parent="Layout/Bar"]
+
+[node name="SectionScroll" type="ScrollContainer" parent="Layout/Bar/BarBox"]
+custom_minimum_size = Vector2(0, 50)
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 0
+scroll_deadzone = 8
+mouse_filter = 1
+
+[node name="SectionPad" type="MarginContainer" parent="Layout/Bar/BarBox/SectionScroll"]
+mouse_filter = 1
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 0
+
+[node name="SectionTabs" type="HBoxContainer" parent="Layout/Bar/BarBox/SectionScroll/SectionPad"]
+unique_name_in_owner = true
+mouse_filter = 1
+
+[node name="SubScroll" type="ScrollContainer" parent="Layout/Bar/BarBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 0
+scroll_deadzone = 8
+mouse_filter = 1
+
+[node name="SubPad" type="MarginContainer" parent="Layout/Bar/BarBox/SubScroll"]
+mouse_filter = 1
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 2
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 8
+
+[node name="SubTabs" type="HBoxContainer" parent="Layout/Bar/BarBox/SubScroll/SubPad"]
+unique_name_in_owner = true
+mouse_filter = 1
+theme_override_constants/separation = 8
+
+[node name="Body" type="Control" parent="Layout"]
+size_flags_vertical = 3
+clip_contents = true
+
+[node name="Scroll" type="ScrollContainer" parent="Layout/Body"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+scroll_deadzone = 8
+
+[node name="Margin" type="MarginContainer" parent="Layout/Body/Scroll"]
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 28
+
+[node name="Content" type="VBoxContainer" parent="Layout/Body/Scroll/Margin"]
+mouse_filter = 2
+theme_override_constants/separation = 14
+
+[node name="MatchScroll" type="ScrollContainer" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 0
+scroll_deadzone = 8
+mouse_filter = 1
+
+[node name="Matches" type="HBoxContainer" parent="Layout/Body/Scroll/Margin/Content/MatchScroll"]
+unique_name_in_owner = true
+mouse_filter = 1
+theme_override_constants/separation = 10
+
+[node name="Team" type="VBoxContainer" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+
+[node name="Summary" type="Label" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"BodyMuted"
+
+[node name="List" type="VBoxContainer" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="Footer" type="VBoxContainer" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+mouse_filter = 2
+theme_override_constants/separation = 2
+
+[node name="EndText" type="Label" parent="Layout/Body/Scroll/Margin/Content/Footer"]
+unique_name_in_owner = true
+horizontal_alignment = 1
+autowrap_mode = 3
+theme_type_variation = &"BlockTitle"
+
+[node name="MarkAll" type="Button" parent="Layout/Body/Scroll/Margin/Content/Footer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 44)
+mouse_filter = 1
+size_flags_horizontal = 4
+theme_type_variation = &"TextButton"
+text = "Hepsini okundu say"
+
+[node name="Empty" type="Label" parent="Layout/Body/Scroll/Margin/Content"]
+unique_name_in_owner = true
+visible = false
+horizontal_alignment = 1
+autowrap_mode = 3
+theme_type_variation = &"BodyMuted"
+text = "Bütün bölümler kapalı. Ayarlar'dan birini açabilirsin."

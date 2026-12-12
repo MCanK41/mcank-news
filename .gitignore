@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.story
+
+# Sayı üretici
+pipeline/.env
+pipeline/.venv/
+__pycache__/
+
+# APK çıktısı
+/build/

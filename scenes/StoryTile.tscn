@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/StoryCard.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/TapContainer.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/ui/RemoteImage.gd" id="3"]
+
+[node name="StoryTile" type="PanelContainer"]
+script = ExtResource("1")
+mouse_filter = 1
+theme_type_variation = &"Flush"
+title_style = "StoryTitle"
+custom_minimum_size = Vector2(236, 0)
+
+[node name="Tap" type="MarginContainer" parent="."]
+script = ExtResource("2")
+unique_name_in_owner = true
+mouse_filter = 1
+
+[node name="Box" type="VBoxContainer" parent="Tap"]
+mouse_filter = 2
+
+[node name="Image" type="TextureRect" parent="Tap/Box"]
+script = ExtResource("3")
+mouse_filter = 2
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 132)
+corner_radius = 16.0
+
+[node name="Pad" type="MarginContainer" parent="Tap/Box"]
+mouse_filter = 2
+theme_override_constants/margin_left = 13
+theme_override_constants/margin_top = 11
+theme_override_constants/margin_right = 13
+theme_override_constants/margin_bottom = 13
+
+[node name="Texts" type="VBoxContainer" parent="Tap/Box/Pad"]
+mouse_filter = 2
+theme_override_constants/separation = 5
+
+[node name="Kicker" type="Label" parent="Tap/Box/Pad/Texts"]
+unique_name_in_owner = true
+theme_type_variation = &"Kicker"
+
+[node name="Title" type="Label" parent="Tap/Box/Pad/Texts"]
+unique_name_in_owner = true
+autowrap_mode = 3
+theme_type_variation = &"StoryTitle"
+max_lines_visible = 3
+text_overrun_behavior = 3
+
+[node name="Meta" type="Label" parent="Tap/Box/Pad/Texts"]
+unique_name_in_owner = true
+theme_type_variation = &"Meta"
+text_overrun_behavior = 3
+clip_text = true
