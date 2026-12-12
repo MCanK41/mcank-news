@@ -18,7 +18,7 @@ mouse_filter = 1
 [node name="Box" type="VBoxContainer" parent="Tap"]
 mouse_filter = 2
 
-[node name="Image" type="TextureRect" parent="Tap/Box"]
+[node name="Image" type="Control" parent="Tap/Box"]
 script = ExtResource("3")
 mouse_filter = 2
 unique_name_in_owner = true

@@ -11,7 +11,7 @@ theme_type_variation = &"Flush"
 text_on_image = true
 custom_minimum_size = Vector2(0, 380)
 
-[node name="Image" type="TextureRect" parent="."]
+[node name="Image" type="Control" parent="."]
 script = ExtResource("2")
 mouse_filter = 2
 unique_name_in_owner = true

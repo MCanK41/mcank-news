@@ -22,7 +22,7 @@ theme_override_constants/separation = 12
 mouse_filter = 2
 theme_override_constants/separation = 8
 
-[node name="Logo" type="TextureRect" parent="Tap/Box/Head"]
+[node name="Logo" type="Control" parent="Tap/Box/Head"]
 script = ExtResource("3")
 mouse_filter = 2
 unique_name_in_owner = true
@@ -50,7 +50,7 @@ mouse_filter = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 5
 
-[node name="HomeLogo" type="TextureRect" parent="Tap/Box/Last/Home"]
+[node name="HomeLogo" type="Control" parent="Tap/Box/Last/Home"]
 script = ExtResource("3")
 mouse_filter = 2
 unique_name_in_owner = true
@@ -85,7 +85,7 @@ mouse_filter = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 5
 
-[node name="AwayLogo" type="TextureRect" parent="Tap/Box/Last/Away"]
+[node name="AwayLogo" type="Control" parent="Tap/Box/Last/Away"]
 script = ExtResource("3")
 mouse_filter = 2
 unique_name_in_owner = true
@@ -114,7 +114,7 @@ theme_type_variation = &"Rule"
 mouse_filter = 2
 theme_override_constants/separation = 12
 
-[node name="Photo" type="TextureRect" parent="Tap/Box/Player/PlayerRow"]
+[node name="Photo" type="Control" parent="Tap/Box/Player/PlayerRow"]
 script = ExtResource("3")
 mouse_filter = 2
 unique_name_in_owner = true

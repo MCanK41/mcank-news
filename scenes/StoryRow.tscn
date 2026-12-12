@@ -46,7 +46,7 @@ theme_type_variation = &"Meta"
 text_overrun_behavior = 3
 clip_text = true
 
-[node name="Image" type="TextureRect" parent="Tap/Row"]
+[node name="Image" type="Control" parent="Tap/Row"]
 script = ExtResource("3")
 mouse_filter = 2
 unique_name_in_owner = true

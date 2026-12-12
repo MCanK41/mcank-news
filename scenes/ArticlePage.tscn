@@ -79,7 +79,7 @@ theme_override_constants/margin_bottom = 32
 mouse_filter = 2
 theme_override_constants/separation = 14
 
-[node name="Image" type="TextureRect" parent="Layout/Body/Scroll/Margin/Content"]
+[node name="Image" type="Control" parent="Layout/Body/Scroll/Margin/Content"]
 script = ExtResource("5")
 mouse_filter = 2
 unique_name_in_owner = true

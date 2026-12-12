@@ -23,7 +23,7 @@ clip_text = true
 mouse_filter = 2
 theme_override_constants/separation = 8
 
-[node name="HomeLogo" type="TextureRect" parent="Box/Home"]
+[node name="HomeLogo" type="Control" parent="Box/Home"]
 script = ExtResource("2")
 mouse_filter = 2
 unique_name_in_owner = true
@@ -46,7 +46,7 @@ theme_type_variation = &"TeamNameBold"
 mouse_filter = 2
 theme_override_constants/separation = 8
 
-[node name="AwayLogo" type="TextureRect" parent="Box/Away"]
+[node name="AwayLogo" type="Control" parent="Box/Away"]
 script = ExtResource("2")
 mouse_filter = 2
 unique_name_in_owner = true
